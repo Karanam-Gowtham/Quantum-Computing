@@ -56,7 +56,7 @@ Day 06 reinforced Module 05 through practical challenges; Module 06 (Python and 
 | 04 | — | Qubits, Superposition and Entanglement · Qubit from an Atom | [View](./Day-04/) |
 | 05 | 08 Dec 2026 | Quantum Gates and Circuits | [View](./Day-05/) |
 | 06 | 09 Dec 2026 | Quantum Gates and Circuits – 25 Hands-on Challenges (Module 05 reinforcement) | [View](./Day-06/) |
-| 07 | 10 Dec 2026 | Quantum Algorithms · Simon’s algorithm (Module 08 in progress) | [View](./Day-07/) |
+| 07 | 10 Dec 2026 | Quantum Algorithms overview and Simon’s algorithm walkthrough (Module 08 in progress) | [View](./Day-07/) |
 
 ## 💻 Hands-on Practicals
 
