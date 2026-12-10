@@ -40,7 +40,7 @@ Through this repository, I will be documenting my daily learning, theoretical co
 
 **Curriculum Progress:** 27.78%
 
-**Training Days Documented:** 6
+**Training Days Documented:** 7
 
 Day 06 reinforced Module 05 through practical challenges; Module 06 (Python and Quantum Programming using Qiskit) remains pending.
 
@@ -56,6 +56,7 @@ Day 06 reinforced Module 05 through practical challenges; Module 06 (Python and 
 | 04 | — | Qubits, Superposition and Entanglement · Qubit from an Atom | [View](./Day-04/) |
 | 05 | 08 Dec 2026 | Quantum Gates and Circuits | [View](./Day-05/) |
 | 06 | 09 Dec 2026 | Quantum Gates and Circuits – 25 Hands-on Challenges (Module 05 reinforcement) | [View](./Day-06/) |
+| 07 | 10 Dec 2026 | Quantum Algorithms · Simon’s algorithm (Module 08 in progress) | [View](./Day-07/) |
 
 ## 💻 Hands-on Practicals
 
@@ -84,6 +85,7 @@ Day 06 reinforced Module 05 through practical challenges; Module 06 (Python and 
 |-----|--------------|----------|
 | 01 | Evolution of Quantum Computing | [View PPT](./Day-01/Evolution_of_Quantum_Computing.pptx) |
 | 02 | Quantum Cryptography | [View PPT](./Day-02/Quantum_Cryptography.pptx) |
+| 07 | Simon’s Algorithm | [View PPT](./Day-07/Simons_Algorithm.pptx) |
 
 ## 🛠️ Tools and Technologies
 
@@ -118,7 +120,7 @@ The following tools and technologies are being used or will be explored througho
 
 **Modules Completed:** 5 out of 18
 
-**Last Updated:** 09 December 2026
+**Last Updated:** 10 December 2026
 
 **Status:** In Progress
 
