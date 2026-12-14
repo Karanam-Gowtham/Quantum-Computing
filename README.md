@@ -40,9 +40,9 @@ Through this repository, I will be documenting my daily learning, theoretical co
 
 **Curriculum Progress:** 27.78%
 
-**Training Days Documented:** 7
+**Training Days Documented:** 9
 
-Day 06 reinforced Module 05 through practical challenges; Module 06 (Python and Quantum Programming using Qiskit) remains pending.
+Day 06 reinforced Module 05 through practical challenges; Module 06 (Python and Quantum Programming using Qiskit) remains pending. Days 07–09 explore Module 08 (Quantum Algorithms), which remains in progress.
 
 `█████░░░░░░░░░░░░░` 27.78%
 
@@ -57,6 +57,8 @@ Day 06 reinforced Module 05 through practical challenges; Module 06 (Python and 
 | 05 | 08 Dec 2026 | Quantum Gates and Circuits | [View](./Day-05/) |
 | 06 | 09 Dec 2026 | Quantum Gates and Circuits – 25 Hands-on Challenges (Module 05 reinforcement) | [View](./Day-06/) |
 | 07 | 10 Dec 2026 | Quantum Algorithms overview and Simon’s algorithm walkthrough (Module 08 in progress) | [View](./Day-07/) |
+| 08 | — | Grover’s Search Algorithm – oracle, diffusion and amplitude amplification | [View](./Day-08/) |
+| 09 | 14 Dec 2026 | Shor’s Algorithm – modular exponentiation, QPE and period finding | [View](./Day-09/) |
 
 ## 💻 Hands-on Practicals
 
@@ -70,6 +72,9 @@ Day 06 reinforced Module 05 through practical challenges; Module 06 (Python and 
 | 04 | Six Composer exercises | [View](./Day-04/) |
 | 05 | Quantum Gates and Circuits – 13 OpenQASM programs | [View](./Day-05/) |
 | 06 | 25 task-based OpenQASM circuit challenges | [View](./Day-06/#hands-on-practicals) |
+| 08 | Two-qubit Grover search (marked state 11) | [Code](./Day-08/grover_search.qasm) |
+| 09 | Iterative Shor period finding (N = 15, a = 2) | [Code](./Day-09/shor_period_finding.qasm) |
+| 09 | Shor classical post-processing example | [Python](./Day-09/classical_postprocessing.py) |
 
 ## 📸 Practical Execution Screenshots
 
@@ -120,7 +125,7 @@ The following tools and technologies are being used or will be explored througho
 
 **Modules Completed:** 5 out of 18
 
-**Last Updated:** 10 December 2026
+**Last Updated:** 14 December 2026
 
 **Status:** In Progress
 
