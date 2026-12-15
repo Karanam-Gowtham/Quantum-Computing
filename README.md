@@ -40,9 +40,9 @@ Through this repository, I will be documenting my daily learning, theoretical co
 
 **Curriculum Progress:** 27.78%
 
-**Training Days Documented:** 9
+**Training Days Documented:** 10
 
-Day 06 reinforced Module 05 through practical challenges; Module 06 (Python and Quantum Programming using Qiskit) remains pending. Days 07–09 explore Module 08 (Quantum Algorithms), which remains in progress.
+Day 06 reinforced Module 05 through practical challenges; Module 06 (Python and Quantum Programming using Qiskit) remains pending. Days 07–09 explore Module 08 (Quantum Algorithms), which remains in progress. Day 10 introduces Module 13 (Quantum Optimization and QAOA), which is also in progress.
 
 `█████░░░░░░░░░░░░░` 27.78%
 
@@ -59,6 +59,7 @@ Day 06 reinforced Module 05 through practical challenges; Module 06 (Python and 
 | 07 | 10 Dec 2026 | Quantum Algorithms overview and Simon’s algorithm walkthrough (Module 08 in progress) | [View](./Day-07/) |
 | 08 | — | Grover’s Search Algorithm – oracle, diffusion and amplitude amplification | [View](./Day-08/) |
 | 09 | 14 Dec 2026 | Shor’s Algorithm – modular exponentiation, QPE and period finding | [View](./Day-09/) |
+| 10 | 15 Dec 2026 | QAOA – introduction and potential real-world applications | [View](./Day-10/) |
 
 ## 💻 Hands-on Practicals
 
@@ -125,7 +126,7 @@ The following tools and technologies are being used or will be explored througho
 
 **Modules Completed:** 5 out of 18
 
-**Last Updated:** 14 December 2026
+**Last Updated:** 15 December 2026
 
 **Status:** In Progress
 
