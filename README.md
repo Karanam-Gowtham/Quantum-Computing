@@ -40,9 +40,9 @@ Through this repository, I will be documenting my daily learning, theoretical co
 
 **Curriculum Progress:** 27.78%
 
-**Training Days Documented:** 10
+**Training Days Documented:** 11
 
-Day 06 reinforced Module 05 through practical challenges; Module 06 (Python and Quantum Programming using Qiskit) remains pending. Days 07–09 explore Module 08 (Quantum Algorithms), which remains in progress. Day 10 introduces Module 13 (Quantum Optimization and QAOA) and continues with weighted Max-Cut examples and QAOA formulation, which remain in progress.
+Day 06 reinforced Module 05 through practical challenges; Module 06 (Python and Quantum Programming using Qiskit) remains pending. Days 07–09 explore Module 08 (Quantum Algorithms), which remains in progress. Day 10 introduces Module 13 (Quantum Optimization and QAOA) and continues with weighted Max-Cut examples and QAOA formulation, which remain in progress. Day 13 explores VQE (Module 08) and introduces quantum processor architecture and cooling (Modules 10–11), which remain in progress.
 
 `█████░░░░░░░░░░░░░` 27.78%
 
@@ -60,6 +60,7 @@ Day 06 reinforced Module 05 through practical challenges; Module 06 (Python and 
 | 08 | — | Grover’s Search Algorithm – oracle, diffusion and amplitude amplification | [View](./Day-08/) |
 | 09 | 14 Dec 2026 | Shor’s Algorithm – modular exponentiation, QPE and period finding | [View](./Day-09/) |
 | 10 | 15–16 Dec 2026 | QAOA – introduction, applications, weighted Max-Cut and cost Hamiltonian | [View](./Day-10/) |
+| 13 | 18 Dec 2026 | Variational Quantum Eigensolver (VQE) and Quantum Processor Architecture | [View](./Day-13/) |
 
 ## 💻 Hands-on Practicals
 
@@ -126,7 +127,7 @@ The following tools and technologies are being used or will be explored througho
 
 **Modules Completed:** 5 out of 18
 
-**Last Updated:** 16 December 2026
+**Last Updated:** 18 December 2026
 
 **Status:** In Progress
 
